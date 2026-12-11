@@ -1,0 +1,43 @@
+.checkout-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.checkout-steps li {
+  flex: 1;
+  min-width: 110px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #eee;
+  color: #555;
+}
+.checkout-steps .active {
+  background: #647d65;
+  color: white;
+}
+.checkout-stage label,.checkout-summary label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+}
+.checkout-stage input:not([type=radio]),.checkout-stage select,.checkout-summary input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.checkout-stage .checkout-radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.checkout-summary small {
+  display: block;
+  margin: 12px 0;
+}
+.checkout-stage button,.checkout-summary button {
+  margin: 5px 0;
+}

@@ -1,0 +1,180 @@
+.admin-shell {
+  display:grid;
+  grid-template-columns:220px minmax(0,1fr);
+  min-height:100vh;
+  background:#f7f9f7;
+  color:#35483a
+}
+.admin-shell aside {
+  background:#fff;
+  padding:24px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  border-right:1px solid #e6ebe5
+}
+.admin-shell aside button,.admin-shell aside a {
+  text-align:left;
+  padding:10px 14px;
+  border:0;
+  background:transparent;
+  border-radius:8px;
+  color:inherit
+}
+.admin-shell aside .active {
+  background:#eff5ee;
+  color:#647d65;
+  font-weight:700
+}
+.admin-shell main {
+  padding:28px;
+  min-width:0
+}
+.admin-shell header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:24px
+}
+.admin-metrics {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+  gap:14px;
+  margin-bottom:24px
+}
+.admin-metrics article,.admin-review,.admin-editor {
+  background:white;
+  border:1px solid #e6ebe5;
+  border-radius:12px;
+  padding:18px;
+  margin-bottom:12px
+}
+.admin-table {
+  overflow:auto;
+  background:white;
+  border-radius:12px;
+  border:1px solid #e6ebe5;
+  margin:16px 0
+}
+.admin-table table {
+  width:100%;
+  border-collapse:collapse;
+  text-align:left
+}
+.admin-table th,.admin-table td {
+  padding:12px;
+  border-bottom:1px solid #eee;
+  vertical-align:top
+}
+.admin-table small {
+  display:block;
+  max-width:240px
+}
+.admin-shell button {
+  font-size:13px;
+  padding:7px 12px;
+  margin:2px;
+  cursor:pointer
+}
+.admin-toolbar {
+  display:flex;
+  gap:12px;
+  align-items:center
+}
+.admin-editor {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px
+}
+.admin-editor label,.admin-login label {
+  display:grid;
+  gap:6px
+}
+.admin-shell input,.admin-login input {
+  padding:10px;
+  border:1px solid #d7dfd6;
+  border-radius:8px;
+  min-width:0
+}
+.admin-login {
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  background:#f7f9f7
+}
+.admin-login form {
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  display:grid;
+  gap:14px;
+  width:min(400px,90vw)
+}
+.admin-bar {
+  display:grid;
+  grid-template-columns:130px 1fr 40px;
+  gap:12px;
+  align-items:center;
+  margin:12px 0
+}
+.admin-bar progress {
+  width:100%;
+  accent-color:#647d65
+}
+@media(max-width:700px) {
+  .admin-shell {
+    grid-template-columns:1fr
+  }
+  .admin-shell aside {
+    flex-direction:row;
+    overflow:auto;
+    align-items:center
+  }
+  .admin-shell aside h2 {
+    white-space:nowrap;
+    font-size:16px
+  }
+  .admin-shell main {
+    padding:16px
+  }
+}
+
+/* Premium management workspace */
+.admin-shell { background: #f4f7f4; grid-template-columns: 245px minmax(0, 1fr); }
+.admin-shell aside { background: #243223; color: #fff; border: 0; }
+.admin-shell aside h2 { color: #fff; margin: 0 0 24px; }
+.admin-shell aside h2 small { display: block; font-size: 10px; letter-spacing: 2px; color: #c4d3c2; }
+.admin-shell aside button, .admin-shell aside a { display: flex; align-items: center; gap: 10px; color: #eef4ed; }
+.admin-shell aside .active, .admin-shell aside button:hover { background: #647d65; color: white; }
+.admin-shell main { padding: 32px; }
+.admin-shell header { border-bottom: 1px solid #e0e5e0; padding-bottom: 18px; }
+.admin-header-tag { color: #647d65; background: #ebf2ea; border-radius: 20px; padding: 8px 14px; font-size: 13px; }
+.admin-subtitle { color: #6f786e; margin-bottom: 20px; }
+.admin-metrics { grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); }
+.admin-metrics .metric { border: 0; box-shadow: 0 5px 18px #35483a0b; display: grid; gap: 8px; margin: 0; border-top: 4px solid currentColor; }
+.metric-0 { color: #647d65; } .metric-1 { color: #3467c6; } .metric-2 { color: #a16b13; } .metric-3 { color: #27834b; } .metric-4 { color: #b9611d; } .metric-5 { color: #bc3650; }
+.metric h2 { color: #243223; margin: 0; }
+.admin-table th { background: #edf3ed; color: #455a43; }
+.admin-table td { vertical-align: middle; }
+.admin-table tr:hover td { background: #fbfcfb; }
+.admin-shell main button:not(.primary), .admin-action { background: #fff; border: 1px solid #dde6dc; border-radius: 8px; color: #567d53; padding: 8px 12px; display: inline-flex; align-items: center; gap: 5px; font-size: 13px; }
+.admin-shell main button:disabled { opacity: .5; cursor: not-allowed; }
+.admin-shell select, .admin-shell textarea { border: 1px solid #d7dfd6; border-radius: 8px; padding: 10px; background: white; min-width: 0; }
+.admin-product { display: flex; align-items: center; gap: 12px; }
+.admin-photo { width: 66px; height: 66px; flex-shrink: 0; background: #f5f8f5; border: 1px solid #e6ebe5; border-radius: 10px; overflow: hidden; display: grid; place-items: center; }
+.admin-photo img { width: 100%; height: 100%; object-fit: contain; background: white; }
+.admin-photo span { display: grid; justify-items: center; font-size: 10px; text-align: center; color: #7c867b; }
+.admin-photo.large { width: 110px; height: 90px; }
+.admin-editor .admin-wide { grid-column: 1 / -1; }
+.admin-editor .admin-image-field { display: flex; align-items: center; gap: 14px; }
+.admin-image-field > span { flex: 1; display: grid; gap: 6px; min-width: 0; }
+.admin-category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
+.admin-category { background: white; border: 1px solid #e6ebe5; border-radius: 16px; padding: 14px; }
+.admin-category .admin-photo { width: 100%; height: 160px; margin-bottom: 12px; }
+.admin-stock { border-radius: 20px; padding: 5px 9px; font-size: 12px; white-space: nowrap; }
+.admin-stock.available { color: #247247; background: #e1f4e7; }
+.admin-stock.low { color: #9c610b; background: #fff0d7; }
+.admin-stock.out { color: #b52b45; background: #ffe4e9; }
+.admin-stars { color: #b57913; letter-spacing: 2px; }
+.admin-review hr { border: 0; border-top: 1px solid #e6ebe5; margin: 15px 0; }
+@media(max-width: 700px) { .admin-shell { grid-template-columns: 1fr; } .admin-shell main { padding: 16px; } .admin-toolbar { flex-wrap: wrap; } .admin-shell aside h2 { margin: 0; } .admin-shell aside button { white-space: nowrap; } }

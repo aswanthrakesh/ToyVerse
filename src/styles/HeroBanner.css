@@ -1,0 +1,236 @@
+.hero-carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  touch-action: pan-y;
+  background: #dce6d5;
+}
+.hero-track {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+}
+.hero-carousel .hero-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  border-radius: 0;
+  min-height: 390px;
+  padding: clamp(42px,6vw,76px);
+  padding-bottom: 72px;
+}
+.hero-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fffffff0;
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+.hero-prev {
+  left: 10px;
+}
+.hero-next {
+  right: 10px;
+}
+.hero-arrow:hover {
+  background: var(--primary);
+  color: white;
+}
+.hero-controls {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffffdf;
+  border-radius: 30px;
+  padding: 6px 12px;
+}
+.hero-controls .hero-dots {
+  margin: 0;
+  align-items: center;
+}
+.hero-controls .hero-dots button {
+  width: 12px;
+  height: 12px;
+  transition: width .2s;
+}
+.hero-controls .hero-dots .active {
+  width: 26px;
+  border-radius: 12px;
+}
+@media(max-width:800px) {
+  .hero-carousel .hero-slide {
+    padding: 32px 44px 65px;
+    min-height: 440px;
+    gap: 12px;
+  }
+  .hero-carousel .hero-slide img {
+    max-height: 190px;
+  }
+  .hero-arrow {
+    width: 30px;
+    height: 30px;
+  }
+  .hero-prev {
+    left: 5px;
+  }
+  .hero-next {
+    right: 5px;
+  }
+}
+.hero-status {
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--text-primary);
+}
+.hero-track {
+  will-change: transform;
+}
+.hero-controls {
+  max-width: 95%;
+  gap: 8px;
+}
+.hero-carousel .hero-track {
+  display: flex;
+  width: 100%;
+}
+.hero-carousel .hero-slide {
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+}
+.hero-arrow, .hero-controls {
+  z-index: 2;
+}
+
+/* Gentle depth motion on the active product photograph. */
+.hero-carousel .hero-slide { perspective: 1000px; }
+.hero-carousel .hero-toy-active {
+  animation: toyDepthFloat 3.5s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+@keyframes toyDepthFloat {
+  0%, 100% { transform: translateY(0) rotateY(-5deg) rotateZ(-1deg); }
+  50% { transform: translateY(-12px) rotateY(7deg) rotateZ(1deg) scale(1.025); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-carousel .hero-toy-active { animation: none; }
+}
+.hero-carousel .hero-slide img.hero-toy { object-fit: cover; border-radius: 20px; }
+
+.hero-carousel.animated-hero .hero-slide img.hero-toy {
+  mix-blend-mode: normal;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  border-radius: 20px;
+  box-shadow: 0 16px 40px #35483a30;
+}
+.hero-carousel.animated-hero .hero-slide::before {
+  display: none;
+}
+
+/* Immersive, full-bleed promotional scene. */
+.immersive-slide {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 440px;
+  background: var(--scene-bg);
+  color: white;
+}
+.immersive-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: -2;
+}
+.immersive-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--scene-bg) 0%, color-mix(in srgb, var(--scene-bg) 94%, transparent) 18%, color-mix(in srgb, var(--scene-bg) 55%, transparent) 42%, transparent 78%), linear-gradient(0deg, #0005, transparent 30%);
+}
+.immersive-copy { padding: 90px 7% 100px; max-width: 56%; }
+.immersive-copy small { color: #dcc38a; letter-spacing: 3px; font-weight: 800; }
+.immersive-copy h1 { color: white; font-size: clamp(36px, 6vw, 76px); line-height: 1; margin: 18px 0; }
+.immersive-copy p { color: white; font-size: 19px; line-height: 1.5; }
+.immersive-copy .primary { background: #dcc38a; color: #241a13; display: inline-flex; }
+.immersive-progress { position: absolute; bottom: 0; left: 0; height: 4px; background: #dcc38a; animation: immersiveProgress 3s linear both; }
+@keyframes immersiveProgress { from { width: 0; } to { width: 100%; } }
+@media (max-width: 650px) {
+  .immersive-slide { min-height: 500px; }
+  .immersive-copy { max-width: 95%; padding: 220px 12% 85px; }
+  .immersive-copy p { font-size: 15px; }
+  .immersive-scene { object-position: center top; }
+  .immersive-shade { background: linear-gradient(0deg, var(--scene-bg), color-mix(in srgb, var(--scene-bg) 75%, transparent) 40%, transparent 85%); }
+}
+
+/* Preserve every frame: the scene occupies the right-hand area at its
+   natural aspect ratio, with a soft edge instead of a video-card border. */
+.immersive-slide {
+  display: grid;
+  grid-template-columns: 38% 62%;
+  align-items: center;
+  min-height: clamp(420px, 43vw, 600px);
+}
+.immersive-scene {
+  inset: 0 0 0 auto;
+  width: 65%;
+  height: 100%;
+  object-fit: contain;
+  object-position: right center;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent, #000 9%, #000 100%);
+}
+.immersive-shade {
+  background: linear-gradient(90deg, var(--scene-bg) 0%, var(--scene-bg) 30%, transparent 43%);
+}
+.immersive-copy {
+  position: relative;
+  z-index: 1;
+  max-width: none;
+  padding: 55px 12px 75px clamp(30px, 5vw, 72px);
+}
+.immersive-copy h1 {
+  font-size: clamp(32px, 4vw, 58px);
+}
+@media (max-width: 650px) {
+  .immersive-slide {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .immersive-scene {
+    position: relative;
+    inset: auto;
+    order: -1;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 380 / 267;
+    object-position: center;
+    z-index: 0;
+    -webkit-mask-image: linear-gradient(180deg, #000 90%, transparent);
+    mask-image: linear-gradient(180deg, #000 90%, transparent);
+  }
+  .immersive-shade { display: none; }
+  .immersive-copy {
+    width: 100%;
+    padding: 12px 12% 65px;
+    box-sizing: border-box;
+  }
+  .immersive-copy h1 { margin: 10px 0; }
+}
+.immersive-progress { z-index: 3; }
