@@ -1,302 +1,167 @@
-# \# 🧸 ToyVerse – Woodland Wonder
 
-# 
+<div align="center">
 
-# A modern, responsive toy e-commerce website designed to provide an engaging and user-friendly online shopping experience. ToyVerse features an interactive product catalogue, shopping cart, wishlist, checkout system, order management, customer reviews and an admin dashboard.
+# ToyVerse
 
-# 
+### Discover. Play. Imagine.
 
-# \## ✨ Features
+A modern and responsive toy e-commerce platform.
 
-# 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-# \### Customer Module
+</div>
 
-# 
+---
 
-# \- User registration and login
+## Overview
 
-# \- Interactive homepage with animated hero banners
+**ToyVerse** is a responsive toy e-commerce application
+that provides an interactive shopping experience through
+a woodland-inspired user interface.
 
-# \- Catalogue featuring 40 toy products
+The application brings together product discovery,
+shopping cart management, checkout, order tracking,
+customer reviews and administrative operations.
 
-# \- Multiple product images with image sliders
+---
 
-# \- Product search and category filtering
+## Key Features
 
-# \- Shopping cart management
+| Customer Experience | Store Administration |
+| :--- | :--- |
+| User registration and login | Admin dashboard |
+| Catalogue of 40 toy products | Order management |
+| Product search and filtering | Order status updates |
+| Interactive product galleries | Customer management |
+| Shopping cart and wishlist | Store management |
+| Multi-step checkout | |
+| Order tracking and invoices | |
+| Product ratings and reviews | |
 
-# \- Wishlist management
+### Product Review System
 
-# \- Multi-step checkout process
+- Reviews are associated with individual products.
+- Customers can review purchased products after delivery.
+- Product ratings and customer feedback are displayed
+  on the respective product interface.
 
-# \- Order history and status tracking
+---
 
-# \- Invoice generation
+## Technology Stack
 
-# \- Product-specific ratings and reviews
+| Technology | Implementation |
+| :--- | :--- |
+| React.js | Component-based frontend |
+| JavaScript | Application functionality |
+| CSS3 | Styling and responsive layouts |
+| Context API | Global state management |
+| Vite | Development and production builds |
+| Git & GitHub | Version control |
 
-# \- Review eligibility based on delivered orders
+---
 
-# \- Responsive design for desktop, tablet and mobile devices
+## Project Structure
 
-# 
+```text
+ToyVerse/
+├── public/
+│   └── images/
+│       ├── hero/
+│       └── products/
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
-# \### Admin Module
+---
 
-# 
+## Getting Started
 
-# \- Dedicated admin dashboard
+Clone the repository:
 
-# \- Customer and order management
+```bash
+git clone https://github.com/aswanthrakesh/ToyVerse.git
+```
 
-# \- Order status management
+Navigate to the project directory:
 
-# \- Centralized store management interface
+```bash
+cd ToyVerse
+```
 
-# 
+Install dependencies:
 
-# \## 🛠️ Technologies Used
+```bash
+npm install
+```
 
-# 
+Start the application:
 
-# | Technology | Purpose |
+```bash
+npm run dev
+```
 
-# |---|---|
+Create a production build:
 
-# | React.js | Frontend development |
+```bash
+npm run build
+```
 
-# | JavaScript | Application logic |
+---
 
-# | HTML5 | Website structure |
+## Application Workflow
 
-# | CSS3 | Styling and responsive design |
+```mermaid
+flowchart TD
+    A[Login or Register] --> B[Browse Products]
+    B --> C[Add to Cart]
+    C --> D[Checkout]
+    D --> E[Place Order]
+    E --> F[Track Order]
+    F --> G[Delivered]
+    G --> H[Submit Product Review]
+```
 
-# | React Context API | Global state management |
+---
 
-# | Vite | Development and build tool |
+## Future Enhancements
 
-# | Git \& GitHub | Version control |
+- Spring Boot backend integration
+- MySQL database integration
+- JWT authentication and authorization
+- Secure payment gateway
+- Real-time inventory management
+- Email and order notifications
 
-# 
+The current implementation focuses on frontend
+development and client-side functionality.
 
-# \## 📂 Project Structure
+---
 
-# 
+## Developer
 
-# ```text
+**Aswanth Rakesh**
 
-# ToyVerse/
+Java Full Stack Developer
 
-# ├── public/
+[![GitHub](https://img.shields.io/badge/GitHub-aswanthrakesh-181717?style=for-the-badge&logo=github)](https://github.com/aswanthrakesh)
 
-# │   ├── favicon.svg
+---
 
-# │   └── images/
+<div align="center">
 
-# │       ├── hero/
+**ToyVerse — Bringing imagination to life.**
 
-# │       └── products/
-
-# ├── src/
-
-# │   ├── components/
-
-# │   ├── context/
-
-# │   ├── data/
-
-# │   ├── pages/
-
-# │   ├── styles/
-
-# │   ├── App.jsx
-
-# │   ├── index.css
-
-# │   └── main.jsx
-
-# ├── .gitignore
-
-# ├── index.html
-
-# ├── package.json
-
-# ├── package-lock.json
-
-# ├── vite.config.js
-
-# └── README.md
-
-# ```
-
-# 
-
-# \## 🚀 Installation and Setup
-
-# 
-
-# \### Prerequisites
-
-# 
-
-# \- Node.js
-
-# \- npm
-
-# \- Git
-
-# 
-
-# \### 1. Clone the repository
-
-# 
-
-# ```bash
-
-# git clone https://github.com/aswanthrakesh/ToyVerse.git
-
-# ```
-
-# 
-
-# \### 2. Navigate to the project directory
-
-# 
-
-# ```bash
-
-# cd ToyVerse
-
-# ```
-
-# 
-
-# \### 3. Install dependencies
-
-# 
-
-# ```bash
-
-# npm install
-
-# ```
-
-# 
-
-# \### 4. Start the development server
-
-# 
-
-# ```bash
-
-# npm run dev
-
-# ```
-
-# 
-
-# Open the local URL displayed in the terminal to access the application.
-
-# 
-
-# \### 5. Build for production
-
-# 
-
-# ```bash
-
-# npm run build
-
-# ```
-
-# 
-
-# \## 🔄 Application Workflow
-
-# 
-
-# Customer Registration / Login → Browse Products → Add to Cart → Checkout → Place Order → Track Order → Submit Product Review After Delivery
-
-# 
-
-# The admin dashboard provides a centralized interface for managing store operations and updating order statuses.
-
-# 
-
-# \## 📱 Responsive Design
-
-# 
-
-# ToyVerse is designed to deliver a consistent shopping experience across desktops, tablets and mobile devices, with responsive layouts, interactive components and a woodland-inspired visual theme.
-
-# 
-
-# \## 📌 Current Scope
-
-# 
-
-# The current implementation focuses on frontend development and client-side application functionality.
-
-# 
-
-# \## 🔮 Future Enhancements
-
-# 
-
-# \- Spring Boot REST API integration
-
-# \- MySQL database integration
-
-# \- JWT-based authentication and authorization
-
-# \- Secure online payment gateway integration
-
-# \- Real-time inventory management
-
-# \- Email notifications
-
-# \- Server-side order and review management
-
-# 
-
-# \## 🎯 Learning Outcomes
-
-# 
-
-# \- Component-based application development using React
-
-# \- Global state management using Context API
-
-# \- Responsive user interface development
-
-# \- E-commerce application workflow design
-
-# \- Customer and admin interface development
-
-# \- Git and GitHub version control
-
-# 
-
-# \## 👨‍💻 Author
-
-# 
-
-# \*\*Aswanth Rakesh\*\*
-
-# 
-
-# Java Full Stack Developer
-
-# 
-
-# GitHub: \[aswanthrakesh](https://github.com/aswanthrakesh)
-
-# 
-
-# \---
-
-# 
-
-# Built with React and a passion for creating engaging digital shopping experiences.
-
+</div>
